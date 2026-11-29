@@ -71,3 +71,5 @@ Y por último, seamos honestos: es un plato súper rendidor, práctico y delicio
 # consejo:
 
 Para mejorar, sea preciso con la cantidad de agua respecto al arroz; si le falta queda duro, pero si te pasas queda masacotudo.
+
+compra salsa de tomante. nunca falla
