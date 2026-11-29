@@ -27,3 +27,22 @@ Receta:
 
 ## tiempo de preparacion:
 * 35 minutos
+
+## pasos de preparacion:
+
+Cocinar la pechuga de pollo en agua hirviendo con un poco de sal
+
+Desmechar el pollo cuando esté listo y guardar el caldo
+
+Picar la cebolla, el ajo, el pimentón y la zanahoria
+
+Freír las verduras picadas en aceite hasta que estén blandas
+
+Agregar el arroz y sofreírlo un par de minutos con las verduras
+
+Agregar el caldo de pollo, las arvejas y el pollo desmechado
+
+Agregar sal y pimienta al gusto y dejar cocinar a fuego medio hasta que seque
+
+Tapar a fuego bajo por 10 minutos más para que el grano abra bien
+
