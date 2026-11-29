@@ -57,3 +57,13 @@ Puedes agregar más pimentón si te gusta con un sabor más dulce y aromático
 Puedes agregar salsa de soya o color si te gusta más oscuro y con más sabor
 
 Puedes agregar más pollo si te gusta con más proteína
+
+# por que me gusta el arroz con pollo
+
+"Mira, la gente cree que es solo arroz revuelto con carne, pero no entienden la magia que hay detrás.
+
+Primero, es un plato que reúne a todo el mundo. Para mí, el olor del sofrito con cebolla, ajo y pimentón mezclándose con el caldo de pollo llena toda la cocina y te transporta de inmediato a una reunión familiar, a celebración y a comida hecha con cariño.
+
+Segundo, la combinación de colores y sabores es increíble: tienes el arroz sueltico que absorbió todo el sabor del caldo, el pollo suave y bien sazonado, y el toque fresco de la zanahoria y las arvejas en cada cucharada. Todos los ingredientes se integran tan bien que no necesitas nada más para quedar satisfecho.
+
+Y por último, seamos honestos: es un plato súper rendidor, práctico y delicioso incluso al día siguiente. Lo acompañas con unas papitas fritas o unas tajadas de maduro, y cada bocado es puro gusto. No necesita ser una receta elegante ni complicada para ser sencillamente espectacular."
