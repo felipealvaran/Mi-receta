@@ -46,3 +46,6 @@ Agregar sal y pimienta al gusto y dejar cocinar a fuego medio hasta que seque
 
 Tapar a fuego bajo por 10 minutos más para que el grano abra bien
 
+
+# cantidad de platos
+salen 6 platos
