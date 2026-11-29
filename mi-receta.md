@@ -24,3 +24,6 @@ Receta:
 10 Pimentón
 
 11 Arvejas
+
+## tiempo de preparacion:
+* 35 minutos
